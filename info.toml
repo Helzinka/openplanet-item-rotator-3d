@@ -1,0 +1,8 @@
+[meta]
+name = "Item Rotator 3D"
+author = "Helzinka"
+category = "Map Editor"
+version = "1.4.0"
+
+[script]
+dependencies = [ "Camera" ]
