@@ -2,6 +2,8 @@
 
 An [Openplanet](https://openplanet.dev) plugin to rotate and move items already placed in the map editor, on all three axes.
 
+![Item Rotator 3D moving a colonnade in the map editor](docs/screenshot.png)
+
 ## Features
 
 - Drag a ring to rotate an item, or an arrow to move it.
