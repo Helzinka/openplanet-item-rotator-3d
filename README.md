@@ -24,7 +24,7 @@ An [Openplanet](https://openplanet.dev) plugin to rotate and move items already 
 
 Until a signed version is available from Openplanet's plugin manager, the plugin needs Openplanet's Developer signature mode.
 
-1. Download `ItemRotator3D.op` from the [latest release](https://github.com/Helzinka/ItemRotator3D/releases/latest).
+1. Download `ItemRotator3D.op` from the [latest release](https://github.com/Helzinka/openplanet-item-rotator-3d/releases/latest).
 2. Copy it to the `Plugins` folder inside your user folder's `Openplanet4` folder.
 3. Restart the game.
 
